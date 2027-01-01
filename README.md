@@ -1,2 +1,2 @@
-# codewars-practice
-Daily Codewars practice solutions in Java and JavaScript to build syntax fluency and problem solving consistency.
+# java-js-practice
+Daily Java and JavaScript practice solutions to build syntax fluency and logic building consistency.
